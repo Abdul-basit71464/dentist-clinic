@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ========== META & SEO ========== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dentist Clinic - Premium dental care for healthy, beautiful smiles. Book your appointment today." />
+  <meta name="keywords" content="dentist, dental clinic, teeth cleaning, dental implants, cosmetic dentistry, braces" />
+  <meta name="author" content="Abdul Basit" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Dentist Clinic - Healthy Smiles Begin Here" />
+  <meta property="og:description" content="Premium dental care services for the whole family." />
+  <meta property="og:type" content="website" />
+  <title>Dentist Clinic | Healthy Smiles Begin Here</title>
+
+  <!-- ========== FAVICON ========== -->
+  <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+
+  <!-- ========== GOOGLE FONTS ========== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ========== FONT AWESOME ========== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ========== STYLESHEET ========== -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" class="loader" aria-label="Loading">
+    <div class="loader-inner">
+      <div class="loader-tooth">
+        <i class="fa-solid fa-tooth"></i>
+      </div>
+      <p>Loading...</p>
+    </div>
+  </div>
+
+  <!-- ========== SCROLL TO TOP BUTTON ========== -->
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ====================================================
+       NAVIGATION BAR
+  ===================================================== -->
+  <header class="header" id="header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container nav-container">
+
+        <!-- Logo -->
+        <a href="#home" class="nav-logo" aria-label="Dentist Clinic Home">
+          <span class="logo-icon"><i class="fa-solid fa-tooth"></i></span>
+          <span class="logo-text">Dent<span class="logo-accent">Care</span></span>
+        </a>
+
+        <!-- Nav Links -->
+        <ul class="nav-links" id="navLinks" role="menubar">
+          <li role="none"><a href="#home"         class="nav-link active" role="menuitem">Home</a></li>
+          <li role="none"><a href="#about"        class="nav-link"        role="menuitem">About</a></li>
+          <li role="none"><a href="#services"     class="nav-link"        role="menuitem">Services</a></li>
+          <li role="none"><a href="#doctors"      class="nav-link"        role="menuitem">Doctors</a></li>
+          <li role="none"><a href="#pricing"      class="nav-link"        role="menuitem">Pricing</a></li>
+          <li role="none"><a href="#testimonials" class="nav-link"        role="menuitem">Testimonials</a></li>
+          <li role="none"><a href="#faq"          class="nav-link"        role="menuitem">FAQ</a></li>
+          <li role="none"><a href="#contact"      class="nav-link"        role="menuitem">Contact</a></li>
+        </ul>
+
+        <!-- CTA + Hamburger -->
+        <div class="nav-actions">
+          <a href="#appointment" class="btn btn-primary nav-cta">
+            <i class="fa-solid fa-calendar-check"></i> Appointment
+          </a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ====================================================
+       HERO SECTION
+  ===================================================== -->
+  <section id="home" class="hero">
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-container">
+      <!-- Text -->
+      <div class="hero-content animate-left">
+        <span class="hero-badge">
+          <i class="fa-solid fa-shield-halved"></i> Trusted by 5000+ Patients
+        </span>
+        <h1 class="hero-title">
+          Healthy Smiles<br><span class="text-gradient">Begin Here</span>
+        </h1>
+        <p class="hero-desc">
+          Experience world-class dental care in a warm, welcoming environment.
+          Our expert team combines advanced technology with gentle, personalized
+          treatment to give you the smile you deserve.
+        </p>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>10+</strong><span>Years Exp.</span></div>
+          <div class="hero-stat-divider" aria-hidden="true"></div>
+          <div class="hero-stat"><strong>5K+</strong><span>Happy Patients</span></div>
+          <div class="hero-stat-divider" aria-hidden="true"></div>
+          <div class="hero-stat"><strong>25+</strong><span>Specialists</span></div>
+        </div>
+        <div class="hero-btns">
+          <a href="#appointment" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-calendar-check"></i> Book Appointment
+          </a>
+          <a href="#about" class="btn btn-outline btn-lg">
+            <i class="fa-solid fa-play"></i> Learn More
+          </a>
+        </div>
+      </div>
+      <!-- Image -->
+      <div class="hero-image animate-right">
+        <div class="hero-img-wrapper">
+          <img
+            src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80"
+            alt="Professional dentist smiling"
+            class="hero-img"
+            loading="eager"
+          />
+          <div class="hero-img-badge">
+            <i class="fa-solid fa-star"></i>
+            <span><strong>4.9</strong> Rating</span>
+          </div>
+          <div class="hero-img-card">
+            <i class="fa-solid fa-tooth"></i>
+            <div>
+              <strong>Next Available</strong>
+              <span>Today, 2:00 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Wave -->
+    <div class="hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path d="M0,60 C240,100 480,0 720,50 C960,100 1200,20 1440,60 L1440,100 L0,100 Z" fill="#f8faff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       ABOUT SECTION
+  ===================================================== -->
+  <section id="about" class="about section-padding">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Image Column -->
+        <div class="about-image-col animate-left">
+          <div class="about-img-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=80"
+              alt="Dentist examining patient"
+              class="about-img"
+              loading="lazy"
+            />
+            <div class="about-exp-badge">
+              <span class="exp-number">10+</span>
+              <span class="exp-text">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text Column -->
+        <div class="about-content animate-right">
+          <span class="section-badge">About Our Clinic</span>
+          <h2 class="section-title">Your Health Is Our <span class="text-gradient">Top Priority</span></h2>
+          <p class="about-intro">
+            DentCare Clinic is a state-of-the-art dental facility dedicated to providing
+            exceptional oral health care. Since 2014, we've served thousands of families
+            with compassion, precision, and the latest dental technology.
+          </p>
+
+          <div class="about-mv-grid">
+            <div class="mv-card">
+              <div class="mv-icon"><i class="fa-solid fa-bullseye"></i></div>
+              <h4>Our Mission</h4>
+              <p>To deliver personalized, high-quality dental care that improves lives and builds lasting patient relationships.</p>
+            </div>
+            <div class="mv-card">
+              <div class="mv-icon"><i class="fa-solid fa-eye"></i></div>
+              <h4>Our Vision</h4>
+              <p>To be the most trusted dental clinic, setting the standard for excellence in oral healthcare.</p>
+            </div>
+          </div>
+
+          <h3 class="why-title">Why Choose Us?</h3>
+          <ul class="why-list">
+            <li><i class="fa-solid fa-circle-check"></i> Board-certified dental specialists</li>
+            <li><i class="fa-solid fa-circle-check"></i> Latest digital dental technology</li>
+            <li><i class="fa-solid fa-circle-check"></i> Pain-free, comfortable treatments</li>
+            <li><i class="fa-solid fa-circle-check"></i> Flexible payment plans available</li>
+            <li><i class="fa-solid fa-circle-check"></i> Emergency dental care 24/7</li>
+            <li><i class="fa-solid fa-circle-check"></i> Child-friendly environment</li>
+          </ul>
+          <a href="#appointment" class="btn btn-primary">Schedule a Visit</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       SERVICES SECTION
+  ===================================================== -->
+  <section id="services" class="services section-padding bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">What We Offer</span>
+        <h2 class="section-title">Our Dental <span class="text-gradient">Services</span></h2>
+        <p class="section-subtitle">Comprehensive dental care tailored to every member of your family, using the latest techniques and technology.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Service Card 1 -->
+        <article class="service-card animate-up">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-tooth"></i>
+          </div>
+          <h3>Teeth Cleaning</h3>
+          <p>Professional cleaning to remove plaque, tartar, and stains for a healthier, brighter smile.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Service Card 2 -->
+        <article class="service-card animate-up" style="--delay:0.1s">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <h3>Teeth Whitening</h3>
+          <p>Advanced whitening treatments to brighten your smile by up to 8 shades in a single visit.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Service Card 3 -->
+        <article class="service-card animate-up" style="--delay:0.2s">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+          </div>
+          <h3>Dental Implants</h3>
+          <p>Permanent tooth replacement solutions that look, feel, and function like natural teeth.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Service Card 4 -->
+        <article class="service-card animate-up" style="--delay:0.3s">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-syringe"></i>
+          </div>
+          <h3>Root Canal</h3>
+          <p>Gentle, painless root canal therapy to save infected teeth and relieve severe pain.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Service Card 5 -->
+        <article class="service-card animate-up" style="--delay:0.4s">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-align-center"></i>
+          </div>
+          <h3>Braces</h3>
+          <p>Metal, ceramic, and clear aligner options to straighten your smile comfortably and effectively.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Service Card 6 -->
+        <article class="service-card animate-up" style="--delay:0.5s">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3>Cosmetic Dentistry</h3>
+          <p>Veneers, bonding, and smile makeovers to transform your smile and boost your confidence.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Service Card 7 -->
+        <article class="service-card animate-up" style="--delay:0.6s">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-child-reaching"></i>
+          </div>
+          <h3>Pediatric Dentistry</h3>
+          <p>Gentle, fun dental care designed specially for children to build healthy habits from an early age.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Service Card 8 -->
+        <article class="service-card animate-up" style="--delay:0.7s">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-kit-medical"></i>
+          </div>
+          <h3>Emergency Dental Care</h3>
+          <p>Same-day emergency appointments available 24/7 for toothaches, broken teeth, and dental trauma.</p>
+          <a href="#appointment" class="service-link">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       STATISTICS COUNTER SECTION
+  ===================================================== -->
+  <section class="stats-section" aria-label="Clinic statistics">
+    <div class="stats-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="stats-grid">
+
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+          <div class="stat-content">
+            <span class="stat-number" data-target="10" data-suffix="+">0</span>
+            <p>Years Experience</p>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+          <div class="stat-content">
+            <span class="stat-number" data-target="5000" data-suffix="+">0</span>
+            <p>Happy Patients</p>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-user-doctor"></i></div>
+          <div class="stat-content">
+            <span class="stat-number" data-target="25" data-suffix="+">0</span>
+            <p>Dental Experts</p>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+          <div class="stat-content">
+            <span class="stat-number" data-target="15000" data-suffix="+">0</span>
+            <p>Successful Treatments</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       MEET OUR DOCTORS SECTION
+  ===================================================== -->
+  <section id="doctors" class="doctors section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Our Specialists</span>
+        <h2 class="section-title">Meet Our <span class="text-gradient">Expert Doctors</span></h2>
+        <p class="section-subtitle">Our team of board-certified specialists brings years of experience and a passion for creating beautiful, healthy smiles.</p>
+      </div>
+
+      <div class="doctors-grid">
+
+        <!-- Doctor 1 -->
+        <article class="doctor-card animate-up">
+          <div class="doctor-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80"
+              alt="Dr. Sarah Johnson - Chief Dentist"
+              loading="lazy"
+            />
+            <div class="doctor-social">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Sarah Johnson</h3>
+            <span class="doctor-spec">Chief Dentist & Cosmetic Specialist</span>
+            <div class="doctor-exp">
+              <i class="fa-solid fa-briefcase"></i> 12 Years Experience
+            </div>
+          </div>
+        </article>
+
+        <!-- Doctor 2 -->
+        <article class="doctor-card animate-up" style="--delay:0.15s">
+          <div class="doctor-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80"
+              alt="Dr. Michael Chen - Orthodontist"
+              loading="lazy"
+            />
+            <div class="doctor-social">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Michael Chen</h3>
+            <span class="doctor-spec">Orthodontist & Braces Expert</span>
+            <div class="doctor-exp">
+              <i class="fa-solid fa-briefcase"></i> 9 Years Experience
+            </div>
+          </div>
+        </article>
+
+        <!-- Doctor 3 -->
+        <article class="doctor-card animate-up" style="--delay:0.3s">
+          <div class="doctor-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80"
+              alt="Dr. Emily Davis - Pediatric Dentist"
+              loading="lazy"
+            />
+            <div class="doctor-social">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Emily Davis</h3>
+            <span class="doctor-spec">Pediatric Dentist</span>
+            <div class="doctor-exp">
+              <i class="fa-solid fa-briefcase"></i> 7 Years Experience
+            </div>
+          </div>
+        </article>
+
+        <!-- Doctor 4 -->
+        <article class="doctor-card animate-up" style="--delay:0.45s">
+          <div class="doctor-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&q=80"
+              alt="Dr. Omar Farooq - Implant Surgeon"
+              loading="lazy"
+            />
+            <div class="doctor-social">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Omar Farooq</h3>
+            <span class="doctor-spec">Dental Implant Surgeon</span>
+            <div class="doctor-exp">
+              <i class="fa-solid fa-briefcase"></i> 15 Years Experience
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       PRICING SECTION
+  ===================================================== -->
+  <section id="pricing" class="pricing section-padding bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Transparent Pricing</span>
+        <h2 class="section-title">Affordable <span class="text-gradient">Care Plans</span></h2>
+        <p class="section-subtitle">Simple, transparent pricing with no hidden fees. Choose a plan that fits your needs and budget.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Basic Plan -->
+        <div class="pricing-card animate-up">
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Basic Checkup</h3>
+            <p>Perfect for routine dental care</p>
+          </div>
+          <div class="pricing-price">
+            <span class="currency">$</span>
+            <span class="amount">49</span>
+            <span class="period">/visit</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> Full Dental Examination</li>
+            <li><i class="fa-solid fa-check"></i> Professional Teeth Cleaning</li>
+            <li><i class="fa-solid fa-check"></i> X-Ray (1 set)</li>
+            <li><i class="fa-solid fa-check"></i> Oral Health Report</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Whitening Treatment</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Priority Scheduling</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Emergency Coverage</li>
+          </ul>
+          <a href="#appointment" class="btn btn-outline btn-block">Get Started</a>
+        </div>
+
+        <!-- Standard Plan (Featured) -->
+        <div class="pricing-card featured animate-up" style="--delay:0.15s">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fa-solid fa-star"></i></div>
+            <h3>Standard Care</h3>
+            <p>Comprehensive dental wellness</p>
+          </div>
+          <div class="pricing-price">
+            <span class="currency">$</span>
+            <span class="amount">129</span>
+            <span class="period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> Everything in Basic</li>
+            <li><i class="fa-solid fa-check"></i> Teeth Whitening Session</li>
+            <li><i class="fa-solid fa-check"></i> 2 X-Ray Sets Included</li>
+            <li><i class="fa-solid fa-check"></i> Priority Scheduling</li>
+            <li><i class="fa-solid fa-check"></i> Fluoride Treatment</li>
+            <li><i class="fa-solid fa-check"></i> 10% Off Treatments</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Emergency Coverage</li>
+          </ul>
+          <a href="#appointment" class="btn btn-primary btn-block">Get Started</a>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="pricing-card animate-up" style="--delay:0.3s">
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fa-solid fa-crown"></i></div>
+            <h3>Premium Smile</h3>
+            <p>All-inclusive premium package</p>
+          </div>
+          <div class="pricing-price">
+            <span class="currency">$</span>
+            <span class="amount">249</span>
+            <span class="period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> Everything in Standard</li>
+            <li><i class="fa-solid fa-check"></i> Full Smile Makeover Plan</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited X-Rays</li>
+            <li><i class="fa-solid fa-check"></i> Emergency Dental Coverage</li>
+            <li><i class="fa-solid fa-check"></i> Cosmetic Consultation</li>
+            <li><i class="fa-solid fa-check"></i> 20% Off All Treatments</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated Care Coordinator</li>
+          </ul>
+          <a href="#appointment" class="btn btn-outline btn-block">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       TESTIMONIALS SECTION
+  ===================================================== -->
+  <section id="testimonials" class="testimonials section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Patient Reviews</span>
+        <h2 class="section-title">What Our Patients <span class="text-gradient">Say</span></h2>
+        <p class="section-subtitle">Real stories from real patients — see why thousands trust DentCare for their dental health.</p>
+      </div>
+
+      <div class="testimonials-slider-wrapper">
+        <div class="testimonials-slider" id="testimonialSlider">
+
+          <!-- Review 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "DentCare completely transformed my smile! Dr. Sarah was incredibly gentle and professional.
+                My whitening results are beyond what I expected. I finally feel confident smiling again!"
+              </p>
+              <div class="testimonial-rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt="Jessica Williams" loading="lazy" />
+                <div>
+                  <strong>Jessica Williams</strong>
+                  <span>Teeth Whitening Patient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "I was terrified of dental visits but the team here made me feel so comfortable.
+                Dr. Chen explained every step of my braces treatment. Best dental experience I've ever had!"
+              </p>
+              <div class="testimonial-rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Marcus Thompson" loading="lazy" />
+                <div>
+                  <strong>Marcus Thompson</strong>
+                  <span>Orthodontics Patient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "My daughter loves coming here thanks to Dr. Emily! The clinic is so child-friendly.
+                The staff is patient and kind. As a parent, I couldn't ask for better pediatric care."
+              </p>
+              <div class="testimonial-rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Rachel Kim" loading="lazy" />
+                <div>
+                  <strong>Rachel Kim</strong>
+                  <span>Parent – Pediatric Patient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 4 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testimonial-text">
+                "Got dental implants done by Dr. Omar and the results are phenomenal. Looks and feels
+                completely natural. The whole process was smooth and the follow-up care was excellent."
+              </p>
+              <div class="testimonial-rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=80" alt="David Park" loading="lazy" />
+                <div>
+                  <strong>David Park</strong>
+                  <span>Dental Implant Patient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- end slider -->
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn prev" id="sliderPrev" aria-label="Previous testimonial">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Testimonial navigation"></div>
+          <button class="slider-btn next" id="sliderNext" aria-label="Next testimonial">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       FAQ SECTION
+  ===================================================== -->
+  <section id="faq" class="faq section-padding bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked <span class="text-gradient">Questions</span></h2>
+        <p class="section-subtitle">Find answers to our most commonly asked questions. Can't find yours? Contact us directly.</p>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-accordion">
+
+          <div class="faq-item active">
+            <button class="faq-question" aria-expanded="true">
+              <span>How often should I visit the dentist?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>We recommend visiting the dentist every 6 months for routine check-ups and cleanings. However, if you have specific dental concerns or conditions, your dentist may suggest more frequent visits to maintain optimal oral health.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is teeth whitening safe?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, professional teeth whitening performed by our certified dentists is completely safe. We use clinically tested whitening agents at controlled concentrations that effectively whiten teeth without damaging the enamel.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How long does a dental implant procedure take?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>The dental implant process typically takes 3–6 months in total. The implant is placed in a surgical procedure, followed by a healing period of 3–4 months before the final crown is attached. We ensure the process is as comfortable and efficient as possible.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you offer payment plans?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! We believe everyone deserves quality dental care. We offer flexible payment plans and accept most major insurance providers. Our care coordinators can help you explore financing options that fit your budget during your consultation.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>At what age should children have their first dental visit?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>The American Academy of Pediatric Dentistry recommends a child's first dental visit by their first birthday or within 6 months of their first tooth appearing. Early visits help establish good oral habits and allow us to monitor dental development.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Are root canal treatments painful?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Modern root canal treatments are no more uncomfortable than getting a regular filling. We use advanced anesthesia techniques to ensure you are completely comfortable throughout the procedure. Most patients report feeling immediate relief from the tooth pain that brought them in.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- FAQ Image -->
+        <div class="faq-image-col">
+          <div class="faq-img-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1588776814546-ec7e4b5fe3cd?w=600&q=80"
+              alt="Dentist answering patient questions"
+              loading="lazy"
+            />
+            <div class="faq-contact-card">
+              <i class="fa-solid fa-headset"></i>
+              <div>
+                <strong>Still have questions?</strong>
+                <a href="tel:+15551234567">+1 (555) 123-4567</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       APPOINTMENT SECTION
+  ===================================================== -->
+  <section id="appointment" class="appointment section-padding">
+    <div class="container">
+      <div class="appointment-wrapper">
+
+        <!-- Left Info -->
+        <div class="appointment-info animate-left">
+          <span class="section-badge">Book a Visit</span>
+          <h2 class="section-title">Schedule Your <span class="text-gradient">Appointment</span></h2>
+          <p>Take the first step toward a healthier smile. Our team is ready to provide you with exceptional dental care at a time that works for you.</p>
+
+          <div class="appt-features">
+            <div class="appt-feature">
+              <div class="appt-feature-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <strong>Flexible Timing</strong>
+                <span>Mon–Sat: 8 AM – 8 PM</span>
+              </div>
+            </div>
+            <div class="appt-feature">
+              <div class="appt-feature-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <strong>Call Us Anytime</strong>
+                <span>+1 (555) 123-4567</span>
+              </div>
+            </div>
+            <div class="appt-feature">
+              <div class="appt-feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div>
+                <strong>Insurance Accepted</strong>
+                <span>All major providers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="appointment-form-wrapper animate-right">
+          <form class="appointment-form" id="appointmentForm" novalidate aria-label="Appointment booking form">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptName">Full Name <span aria-hidden="true">*</span></label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-user"></i>
+                  <input type="text" id="apptName" name="name" placeholder="e.g. John Smith" required autocomplete="name" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="apptEmail">Email Address <span aria-hidden="true">*</span></label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-envelope"></i>
+                  <input type="email" id="apptEmail" name="email" placeholder="john@example.com" required autocomplete="email" />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptPhone">Phone Number <span aria-hidden="true">*</span></label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-phone"></i>
+                  <input type="tel" id="apptPhone" name="phone" placeholder="+1 (555) 000-0000" required autocomplete="tel" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="apptDate">Preferred Date <span aria-hidden="true">*</span></label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-calendar"></i>
+                  <input type="date" id="apptDate" name="date" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="apptService">Select Service <span aria-hidden="true">*</span></label>
+              <div class="input-icon-wrap">
+                <i class="fa-solid fa-tooth"></i>
+                <select id="apptService" name="service" required>
+                  <option value="" disabled selected>Choose a service...</option>
+                  <option value="cleaning">Teeth Cleaning</option>
+                  <option value="whitening">Teeth Whitening</option>
+                  <option value="implants">Dental Implants</option>
+                  <option value="root-canal">Root Canal</option>
+                  <option value="braces">Braces</option>
+                  <option value="cosmetic">Cosmetic Dentistry</option>
+                  <option value="pediatric">Pediatric Dentistry</option>
+                  <option value="emergency">Emergency Dental Care</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="apptMessage">Additional Message</label>
+              <div class="input-icon-wrap textarea-wrap">
+                <i class="fa-solid fa-message"></i>
+                <textarea id="apptMessage" name="message" rows="4" placeholder="Tell us about your dental concern or any special requests..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              <i class="fa-solid fa-calendar-check"></i> Book My Appointment
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       CONTACT SECTION
+  ===================================================== -->
+  <section id="contact" class="contact section-padding bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="text-gradient">Us</span></h2>
+        <p class="section-subtitle">Have questions or need assistance? We're here to help. Reach out through any channel below.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info Cards -->
+        <div class="contact-info-col">
+
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4>Our Location</h4>
+              <p>123 Smile Street, Dental District<br />New York, NY 10001, USA</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h4>Phone Numbers</h4>
+              <p>
+                <a href="tel:+15551234567">+1 (555) 123-4567</a><br />
+                <a href="tel:+15559876543">+1 (555) 987-6543</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h4>Email Address</h4>
+              <p>
+                <a href="mailto:info@dentcare.com">info@dentcare.com</a><br />
+                <a href="mailto:appointments@dentcare.com">appointments@dentcare.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon – Fri: 8:00 AM – 8:00 PM<br />Sat: 9:00 AM – 5:00 PM<br />Sun: Emergency Only</p>
+            </div>
+          </div>
+
+          <!-- Social Media -->
+          <div class="contact-social">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#" aria-label="Facebook" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="YouTube" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Map -->
+        <div class="contact-map-col">
+          <div class="map-wrapper">
+            <iframe
+              title="DentCare Clinic Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.1583!2d-74.119763!3d40.697403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1680000000000"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       FOOTER
+  ===================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Brand -->
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo" aria-label="DentCare Home">
+              <span class="logo-icon"><i class="fa-solid fa-tooth"></i></span>
+              <span class="logo-text">Dent<span class="logo-accent">Care</span></span>
+            </a>
+            <p>Your trusted partner in oral health since 2014. We combine advanced technology with compassionate care to deliver exceptional results.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+              <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+              <li><a href="#doctors"><i class="fa-solid fa-chevron-right"></i> Our Doctors</a></li>
+              <li><a href="#pricing"><i class="fa-solid fa-chevron-right"></i> Pricing</a></li>
+              <li><a href="#faq"><i class="fa-solid fa-chevron-right"></i> FAQ</a></li>
+              <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Teeth Cleaning</a></li>
+              <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Teeth Whitening</a></li>
+              <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Dental Implants</a></li>
+              <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Root Canal</a></li>
+              <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Braces</a></li>
+              <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Cosmetic Dentistry</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="footer-contact">
+            <h4>Contact Info</h4>
+            <ul>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Smile Street, New York, NY 10001</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+15551234567">+1 (555) 123-4567</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:info@dentcare.com">info@dentcare.com</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-clock"></i>
+                <span>Mon–Sat: 8 AM – 8 PM</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2024 DentCare Clinic. All rights reserved. | Designed by <strong>Abdul Basit</strong></p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SUCCESS TOAST ========== -->
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- ========== JAVASCRIPT ========== -->
+  <script src="js/script.js"></script>
+</body>
+</html>
